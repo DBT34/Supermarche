@@ -4,8 +4,4 @@ sources:
   - name: DBT_DBT34
     database: PC_FIVETRAN_TD
     tables:
-      - name: Lieu
-      - name: Commande
-      - name: Produit
-      - name: Client
-      - name: "Ligne Commande"
+      - name: SUPERMARCHE
