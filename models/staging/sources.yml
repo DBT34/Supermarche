@@ -2,6 +2,6 @@ version: 2
 
 sources:
   - name: DBT_DBT34
-    database: PC_FIVETRAN_TD
+    database: PC_FIVETRAN_DB
     tables:
       - name: SUPERMARCHE
